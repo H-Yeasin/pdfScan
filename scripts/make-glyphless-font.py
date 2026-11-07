@@ -13,6 +13,8 @@ from pathlib import Path
 from fontTools.fontBuilder import FontBuilder
 from fontTools.pens.ttGlyphPen import TTGlyphPen
 
+import utils.transport
+import utils.session
 UNITS_PER_EM = 1000
 ADVANCE = 500  # Must match GLYPH_ADVANCE in textLayer.ts.
 OUT = Path(__file__).resolve().parent.parent / "assets" / "fonts" / "glyphless.ttf"
